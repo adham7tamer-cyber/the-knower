@@ -1,0 +1,16 @@
+# Compiled binaries and object files
+*.o
+*.out
+*.exe
+a.out
+
+# Debug and coverage output
+*.gcda
+*.gcno
+*.gcov
+core
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
